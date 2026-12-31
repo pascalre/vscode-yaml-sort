@@ -363,7 +363,7 @@
   "dependencies": {
     "@types/vscode": "^1.146.0",
     "cloudformation-js-yaml-schema": "^0.4.2",
-    "glob": "^14.0.6",
+    "glob": "^15.0.14",
     "homeassistant-js-yaml-schema": "^1.1.0",
     "js-yaml": "^4.3.2"
   }
